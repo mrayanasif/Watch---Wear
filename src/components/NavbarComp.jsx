@@ -9,6 +9,7 @@ export default function NavbarComp() {
             <li><a href="#home">Home</a></li>
             <li><a href="#collection">Collection</a></li>
             <li><a href="#footer">Contact</a></li>
+            <li><a href="#collection">Brands</a></li>
         </ul>
     </nav>
     </div>
